@@ -1,0 +1,1229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Home</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="img/favicon.ico" type="image/x-icon">
+<link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon" />
+<meta name="description" content="Your description">
+<meta name="keywords" content="Your keywords">
+<meta name="author" content="Your name">
+<!--CSS-->
+<link href="bootstrap/css/bootstrap-responsive.min.css" rel="stylesheet">
+
+    <link href="bootstrap/css/camera.css" rel="stylesheet" type="text/css" />
+    
+<link rel="stylesheet" href="css/bootstrap.css" >
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/touchTouch.css">
+<link rel="stylesheet" href="fonts/font-awesome.css">
+<!--JS-->
+<!--<script src="js/jquery.js"></script>
+<script src="js/jquery-migrate-1.2.1.js"></script>
+<script src="js/superfish.js"></script>
+<script src="js/jquery.easing.1.3.js"></script>
+<script src="js/jquery.mobilemenu.js"></script>
+<script src="js/TMForm.js"></script>
+<script src="js/jquery.ui.totop.js"></script>
+
+<script src="js/jquery.equalheights.js"></script>
+<script src="js/jquery.ui.totop.js"></script>
+<script src="js/touchTouch.jquery.js"></script>-->
+<script src="js/TMForm.js"></script>
+<script src="js/jquery.js"></script>
+<script src="js/jquery-migrate-1.2.1.js"></script>
+<script src="js/superfish.js"></script>
+<script src="js/jquery.easing.1.3.js"></script>
+<script src="js/jquery.mobilemenu.js"></script>
+<script src="js/jquery.equalheights.js"></script> 
+<script src="js/jquery.ui.totop.js"></script>
+<script src="js/touchTouch.jquery.js"></script>
+<script>
+$(window).load(function() {
+     // Initialize the gallery
+    $('.thumb-pad3 figure a').touchTouch();
+  });
+</script>
+
+<script type="text/javascript">
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+</script>
+<style>
+.contact_details {
+	/* border-color: #d4dbe1;
+    border-left: 2px solid #d4dbe1;
+    border-right: 2px solid #d4dbe1;
+    border-style: solid;
+    border-width: 1px 2px;*/
+    float: left;
+	/* margin-bottom: 10px;
+    padding: 10px 0 10px 15px;*/
+    width: 100%;
+	height:260px;
+	margin-top:-25px;
+	
+}
+.blue {
+	color: #012d74;
+}
+</style>
+<link href="css/index.css" rel="stylesheet">
+<!--<link href="css/camera.css" rel="stylesheet" type="text/css" />-->
+<!--<link href="css/custom.css" rel="stylesheet" type="text/css" />-->
+<link rel="stylesheet" href="css/demo.css" type="text/css" media="screen" />
+<link rel="stylesheet" href="css/flexslider.css" type="text/css" media="screen" />
+<link href="css/jsMorph.css" rel="stylesheet" type="text/css">
+</head>
+<script type="text/javascript">
+function validateForm(){
+	 var a = document.forms["contact-form"]["name"].value;
+	  var b = document.forms["contact-form"]["email"].value;
+	   var c = document.forms["contact-form"]["mobile"].value;
+	    var d = document.forms["contact-form"]["subject"].value;
+		if (a == null || a == "" ||  a == "Name..." ) {
+        alert("Please enter the Name..");
+		document.forms["contact-form"]["name"].focus();
+        return false;
+    	}
+		if (b == null || b == "" ||  b == "Email..." ) {
+        alert("Please enter the Email...");
+		document.forms["contact-form"]["email"].focus();
+        return false;
+    	}
+		var atpos = b.indexOf("@");
+		var dotpos = b.lastIndexOf(".");
+		if (atpos< 1 || dotpos<atpos+2 || dotpos+2>=b.length) {
+			alert("Not a valid e-mail address");
+			document.forms["contact-form"]["email"].focus();
+			return false;
+		}
+		if (c == null || c == "" ||  c == "Contact No." ) {
+        alert("Please enter the Contact No.");
+		document.forms["contact-form"]["mobile"].focus();
+        return false;
+    	}
+		if (d == null || d == "" ||  d == "Subject..." ) {
+        alert("Please enter the Subject...");
+		document.forms["contact-form"]["subject"].focus();
+        return false;
+    	}
+	return true;	
+	}
+</script>
+<body onload="MM_preloadImages('demos/alloy-flanges.jpg','demos/cnc-vmc-precision-components-exporter.jpg','demos/copper-bronze-alloys.jpg','demos/instrumentation-fittings-exporter.jpg','demos/nickel-stainless-alloy-fasteners.jpg','demos/stainless-steel-fittings.jpg','demos/stainless-steel-nickel-alloy-coils.jpg','demos/stainless-steel-nickel-alloy-hexagonal-bars.jpg','demos/stainless-steel-seamless-pipes-bars.jpg')">
+<!--header--><!--<a href="#" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image9','','demos/alloy-flanges.jpg',1)"><img src="demos/alloy-flanges.jpg" name="Image9" width="776" height="470" border="0"></a><a href="#" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image10','','demos/cnc-vmc-precision-components-exporter.jpg',1)"><img src="demos/cnc-vmc-precision-components-exporter.jpg" name="Image10" width="776" height="470" border="0"></a><a href="#" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image11','','demos/copper-bronze-alloys.jpg',1)"><img src="demos/copper-bronze-alloys.jpg" name="Image11" width="776" height="470" border="0"></a>-->
+<header>
+  <div class="container">
+    <h1 class="navbar-brand navbar-brand_"><a href="index.html"><img src="img/logo.png" alt=""></a></h1>
+    <div class="menuBox">
+      <nav class="navbar navbar-default navbar-static-top tm_navbar clearfix" role="navigation">
+        <ul class="nav sf-menu clearfix">
+          <li class="active"><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li class="sub-menu"><a href="product.html">Products</a>
+            <ul class="submenu">
+              <li><a href="nickel.html">Nickel Alloys</a></li>
+              <li><a href="titanium-alloys.html">Titanium Alloys</a></li>
+              <li><a href="copper-alloys-exporter.html">Copper Alloys</a></li>
+              <li><a href="stainless-steel.html">Stainless Steel</a></li>
+              <li><a href="aluminium-alloys.html">Aluminium Alloys</a></li>
+              <li><a href="gasket.html">Gasket</a></li>
+              <li><a href="fasteners.html">Fasteners</a></li>
+              <li><a href="our-speciality.html">Our Speciality</a></li>
+            </ul>
+          </li>
+          <li><a href="specifications.html">Specifications</a></li>
+          <li><a href="contacts.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+<div class="global indent"> 
+  <!--content-->
+  <div class="container">
+    <div class="row">
+      <section class="col-lg-4 col-md-4 col-sm-12 bannerBox">
+        <div class="row">
+          <article class="col-lg-6 col-md-6 col-sm-6 banner-box1"> <a href="#" style="text-decoration:none; color:#084984;">
+            <p>"Specialist In Fabrication of Nickel &amp; Titanium Alloys"</p>
+            </a> </article>
+          <article class="col-lg-6 col-md-6 col-sm-6 banner-box4"> <a href="offshore-fabrication.html">
+            <figure><img src="img/page1_icon1.png" alt="offshore-fabrication"></figure>
+            <p>Offshore Fabrication Services</p>
+            </a> </article>
+          <article class="col-lg-6 col-md-6 col-sm-6 banner-box3"> <a href="#">
+            <figure><img src="img/page1_icon2.png" alt=""></figure>
+            <p align="left">Our Esteemed Clientile &nbsp;&nbsp;&nbsp;</p>
+            </a> </article>
+          <article class="col-lg-6 col-md-6 col-sm-6 banner-box5"> <a href="#">
+            <figure><img src="img/page1_icon3.png" alt=""></figure>
+            <p align="left">Quality and 3rd Party Inspection</p>
+            </a> </article>
+        </div>
+      </section>
+      <div id="container" class="cf">
+        <div id="main" role="main">
+          <section class="slider">
+            <div class="flexslider">
+           <div style="border:0px solid #00F; height:483px;">
+           <div class="span12">
+    
+                    <div id="headerSeparator"></div>
+
+                    <div class="row-fluid">
+                    	<div class="span7">
+                            <div id="camera_wrap" style="height:484px;">
+								<!--<div data-src="demos/alloy-flanges.jpg" >
+									<div style="position:absolute;bottom:10%;left:3%;padding:10px;width:50%;" class="fadeFromRight camera_effected camera_caption cap1">
+										Alloys Flanges
+									</div>
+								</div>-->
+				<div  data-src="demos/alloy-flanges.jpg"  name="Image9" id="Image9">
+                	
+									<div class="camera_caption fadeFromBottom cap2">
+										Alloys Flanges
+									</div>
+								</div>
+								<div  data-src="demos/cnc-vmc-precision-components-exporter.jpg" name="Image10" id="Image10">
+									<div class="camera_caption fadeFromBottom cap2">
+										Cnc Vmc Precision Components Exporter
+								  </div>
+								</div>
+								<div  data-src="demos/copper-bronze-alloys.jpg" name="Image11" id="Image11">
+									<div class="camera_caption fadeFromBottom cap2">
+										Copper Bronze Alloys
+								  </div>
+								</div>
+                                <!--
+                              
+<div  data-src="demos/instrumentation-fittings-exporter.jpg" name="Image13" id="Image13">
+									<div class="camera_caption fadeFromBottom cap2">
+										Instrumentation Fittings Exporter
+</div>
+								</div>
+                                
+<div  data-src="demos/nickel-stainless-alloy-fasteners.jpg" name="Image14" id="Image14">
+									<div class="camera_caption fadeFromBottom cap2">
+										Nickel Stainless Alloy Fasteners
+</div>
+								</div>
+<div  data-src="demos/stainless-steel-fittings.jpg" name="Image15" id="Image15">
+									<div class="camera_caption fadeFromBottom cap2">
+										Stainless Steel Fittings
+</div>
+								</div>
+                                  
+<div  data-src="demos/stainless-steel-nickel-alloy-coils.jpg" name="Image16" id="Image16">
+									<div class="camera_caption fadeFromBottom cap2">
+										Stainless Steel Nickel Alloy Coils
+</div>
+								</div>
+<div  data-src="demos/stainless-steel-nickel-alloy-hexagonal-bars.jpg" name="Image17" id="Image17">
+									<div class="camera_caption fadeFromBottom cap2">
+										Stainless Steel Nickel Alloy Hexagonal Bars
+</div>
+								</div>
+<div  data-src="demos/stainless-steel-seamless-pipes-bars.jpg" name="Image18" id="Image18">
+									<div class="camera_caption fadeFromBottom cap2">
+										Stainless Steel Seamless Pipes Bars
+</div>
+								</div>
+           -->                 </div>
+
+                        </div>
+                    </div>
+                    <div id="headerSeparator2"></div>
+                </div>
+           </div>
+              
+            </div>
+          </section>
+        </div>
+      </div>
+      <div class="clearfix"></div>
+      <article class="col-lg-12 col-md-12 col-sm-12 allBoxes1">
+        <div class="row">
+          <article class="col-lg-3 col-md-4 col-sm-4 box1" style="width:25%;">
+            <p style="line-height:44px; text-align:left;">The finest supplier for oil,gas & aerospace</p>
+          </article>
+          <article class="col-lg-6 col-md-8 col-sm-8 box2" style="width:70%;">
+            <p align="justify"> <span style="font-weight:bold; line-height:20px;">Harsh steel</span>, 
+              is a master in high temperature nickel and nickel alloys, an exporter and supplier of Nickel alloys and its fabricated components. Nickel and high temperature nickel alloys are formed with a mixture of other metals to form an alloy to resist high temperature applications in Aerospace and Aircraft industry, Chemical industry, Pharma industry, Petrochemical industry, Acid and alkali plants, Marine Industry, Power and gas Industry etc. HARSH STEEL, a professionally managed organization is engaged in the manufacturing and exporting of Nickel alloys, Aluminium alloys, Titanium and duplex steel alloys. Empowered with advanced technology machines and an experienced team, we are able to provide high efficiency products of Nickel alloys, Titanium alloys, Duplex steel alloys in plates, sheets, bars, coils, pipe, pipe fittings, fasteners, forgings and its fabricated components as per customer requirements and drawings. Adhering to strict quality norms, we design metal products as per the national and international quality standards. Perfect combination of durability and strength, our metal products are sure to exceed the expectations of the clients with their performance.<a href="about.html" class="btn-default btn1">Read more</a> </p>
+            <div class="row">
+              <!--<article class="col-lg-4 col-md-4 col-sm-4 iconBox1" style="width:40%;"> <em></em>
+                <div class="extra-wrap" >Email Address:-<a href="#" style="margin-top:-10px;">harshsteel@ymail.com</a> </div>
+              </article>-->
+              <!--<article class="col-lg-8 col-md-8 col-sm-8 iconBox2" style="width:60%;"> <img src="img/page1_icon5.png" alt="">
+                <div class="fa-3x">
+                  <p>Call us:</p>
+                  <p class="tel">+91-7738054217</p>
+                </div>
+              </article>-->
+            </div>
+          </article>
+        </div>
+      </article>
+      <div class="clearfix"></div>
+      <section class="allBoxes3">
+      
+        <article class="col-lg-2 col-md-2 col-sm-2" style="width:19%"> 
+         <div class="contact_details">
+            <p class="blue"><img src="img/contact-icons.png" width="30" height="30"> <!--<span style="font-weight:bold;">Contact Harsh Steel</span>-->
+              <strong>+91-7738054217</strong><br>
+            <a href="skype:harshsteel?call"></a>
+            <script type="text/javascript" src="js/skype-uri.js"></script>
+            <div id="SkypeButton_Call_harshsteel_1"> 
+              <script type="text/javascript">
+    Skype.ui({
+      "name": "dropdown",
+      "element": "SkypeButton_Call_harshsteel_1",
+      "participants": ["harshsteel"],
+      "imageSize":16
+    });
+  </script> 
+            </div><br><br><p><img src="img/email-icons.png" width="35" height="30">
+           	<a href="mailto:harshsteel@ymail.com" style="color:#012d74; padding-right:7px;"><strong>harshsteel@ymail.com</strong></a>
+            <a href="mailto:enquiry@harshsteel.com" style="color:#012d74; padding-left:18%; line-height:0px;"><strong>enquiry@harshsteel.com</strong></a></p>
+            <!--or complete 
+            <a href="contacts.html" class="blue"> <span class="skype_addy" style="color:#012d74; font-weight:bold;">Enquiry Form</span></a> <br>-->
+            </p>
+          </div>
+      
+           
+          
+        </article>
+        
+        <!--<article class="col-lg-2 col-md-2 col-sm-2"> 
+         <img src="img/map.png" alt="map" style="margin-top: -23px;"> </article>-->
+          <article class="col-lg-5 col-md-5 col-sm-5" style="width:80%;">
+          <H4 style="margin-left:175px">WORLD WIDE PRESENCE</H4>
+         <img width="580" title="Global Network" style="float:left" alt="Global Presence" src="images/output.gif">
+         <div style="float:right; width:30%; margin-top:-38px; padding-right:25px">
+          <H4>QUICK ENQUIRY</H4><br>
+         <form action="action_contact1.php" id="contact-form" name="contact-form" method="post" onsubmit="return validateForm();">
+					    	<!--<label>Name</label>-->
+						    	<input name="name" id="name" value="Name..." onfocus="if(this.value==this.defaultValue) this.value='';" onblur="if(this.value=='') this.value=this.defaultValue;" type="text"  class="textbox">
+						   
+						    	<!--<span><label>E-mail</label></span>-->
+						    	<span><input name="email" id="email"  value="Email..." onfocus="if(this.value==this.defaultValue) this.value='';" onblur="if(this.value=='') this.value=this.defaultValue;" type="text" class="textbox"></span>
+						   
+						     	<!--<span><label>Contact No.</label></span>-->
+						    	<input value="Contact No." id="mobile" name="mobile" onfocus="if(this.value==this.defaultValue) this.value='';" onblur="if(this.value=='') this.value=this.defaultValue;" type="text"  class="textbox">
+						 
+						     	<!--<label>Security Code</label>-->
+						    	
+						    	<!--<img src="CaptchaSecurityImages.php?width=100&height=40&characters=5" />
+						    	<input id="security_code" name="security_code" type="text"  value="Security Code"  onfocus="if(this.value==this.defaultValue) this.value='';" onblur="if(this.value=='') this.value=this.defaultValue;" class="textbox"/>
+						   
+						    	--><!--<label>Subject</label>-->
+						    	<span><textarea name="subject" id="subject"  value="Subject..." onfocus="if(this.value==this.defaultValue) this.value='';" onblur="if(this.value=='') this.value=this.defaultValue;">Subject...</textarea></span>
+						   
+						   		<span><input type="submit" class="test1" name="submit" value="Submit us"></span>
+						
+					    </form>
+                        </div>
+          </article>
+         
+       <!-- <article class="col-lg-5 col-md-5 col-sm-5" style="width:60%;">
+              <form method="post" name="form1" onsubmit="CalculateWeight(); return false;">
+                <div id="mid_content_hotproducts" >
+                  <div style="margin-bottom:10px;"></div>
+                  <div class="metal_calc_div1">
+                    <div class="metal_calc_div1_1">Material</div>
+                    <div class="metal_calc_div1_2">:</div>
+                    <div class="metal_calc_div1_3">
+                      <select style="font-family:Verdana, Geneva, sans-serif; font-size:11px; width:150px;" name="product">
+                        <option selected=""> Steel (default) </option>
+                        <option>Aluminum 1100 </option>
+                        <option>Aluminum 2011 </option>
+                        <option>Aluminum 2014 </option>
+                        <option>Aluminum 2017 </option>
+                        <option>Aluminum 2024 </option>
+                        <option>Aluminum 3003 </option>
+                        <option>Aluminum 5005 </option>
+                        <option>Aluminum 5052 </option>
+                        <option>Aluminum 5056 </option>
+                        <option>Aluminum 5083 </option>
+                        <option>Aluminum 5086 </option>
+                        <option>Aluminum 6061 </option>
+                        <option>Aluminum 6063 </option>
+                        <option>Aluminum 7050 </option>
+                        <option>Aluminum 7075 </option>
+                        <option>Aluminum  7178 </option>
+                        <option>Stainless 300 Series </option>
+                        <option>Stainless 400 Series </option>
+                        <option>Nickel 200</option>
+                        <option>Nickel 400</option>
+                        <option>Nickel R-405 </option>
+                        <option>Nickel K-500 </option>
+                        <option>Nickel 600</option>
+                        <option>Nickel 625</option>
+                        <option>Nickel 800H </option>
+                        <option>Nickel 800AT </option>
+                        <option>Nickel 825</option>
+                        <option>Nickel 330</option>
+                        <option>Nickel 20</option>
+                        <option>Nickel C-276 </option>
+                        <option>Nickel 2545MD </option>
+                        <option>Magnesium </option>
+                        <option>Beryllium </option>
+                        <option>Titanium </option>
+                        <option>Zirconium </option>
+                        <option>Cast Iron </option>
+                        <option>Zinc </option>
+                        <option>Brass </option>
+                        <option>Columbium </option>
+                        <option>Copper </option>
+                        <option>Molybdenum </option>
+                        <option>Silver </option>
+                        <option>Lead </option>
+                        <option>Tantalum </option>
+                        <option>Tungsten </option>
+                        <option>Gold </option>
+                      </select>
+                    </div>
+                    <div class="metal_calc_div1_1">Shape</div>
+                    <div class="metal_calc_div1_2">:</div>
+                    <div class="metal_calc_div1_3">
+                      <select name="form" onChange="ChangeLabel();ClearFields();showimage();" style="font-family:Verdana, Geneva, sans-serif; font-size:11px; width:150px;">
+                        <option value="images/w_calc/round.jpg" selected=""> Round </option>
+                        <option value="images/w_calc/square.jpg">Square</option>
+                        <option value="images/w_calc/rect.jpg">Rectangle</option>
+                        <option value="images/w_calc/hexagonal.jpg">Hexagonal</option>
+                        <option value="images/w_calc/octagonal.jpg">Octagonal</option>
+                        <option value="images/w_calc/sheet.jpg">Sheet</option>
+                        <option value="images/w_calc/plate.jpg">Plate</option>
+                        <option value="images/w_calc/sheet.jpg">Flat</option>
+                        <option value="images/w_calc/tublar.jpg">Tubular</option>
+                        <option value="images/w_calc/circular.jpg">Circular </option>
+                        <option value="images/w_calc/ring.jpg">Ring</option>
+                      </select>
+                    </div>
+                    <div class="metal_calc_div1_1">Quantity</div>
+                    <div class="metal_calc_div1_2">:</div>
+                    <div class="metal_calc_div1_3">
+                      <input name="param4" size="2" style="width:145px; height:20px;font-family:Verdana, Geneva, sans-serif; font-size:11px;"  />
+                    </div>
+                    <div style="margin-left:5px;" class="metal_calc_div3">Enter Size Information </div>
+                    <div class="metal_calc_div3">
+                      <div class="metal_calc_div3_1">
+                        <input name="lbl1" onblur="ChangeLabel();" onfocus="if(navigator.appName == 'Netscape'&amp;&amp; parseInt(navigator.appVersion) == 3); else document.forms[0].param1.focus(); " size="10"  style="font-family:Verdana, Geneva, sans-serif; font-size:11px; height:20px;"   />
+                      </div>
+                      <div class="metal_calc_div3_1">
+                        <input name="param1" size="10" style="font-family:Verdana, Geneva, sans-serif; font-size:11px; height:20px;"  />
+                      </div>
+                      <div class="metal_calc_div3_1">
+                        <select name="units1"  style="font-family:Verdana, Geneva, sans-serif; font-size:11px;" >
+                          <option selected="">in</option>
+                          <option>ft</option>
+                          <option>yd</option>
+                          <option>mm</option>
+                          <option>cm</option>
+                          <option>mtr</option>
+                        </select>
+                      </div>
+                    </div>
+                    <div class="metal_calc_div3">
+                      <div class="metal_calc_div3_1">
+                        <input name="lbl2" onfocus="if(!(navigator.appName == 'Netscape' &amp;&amp; parseInt(navigator.appVersion) == 3)){	if(document.forms[0].lbl2.value=='')  document.forms[0].param3.focus(); else document.forms[0].param2.focus();}" size="10"  style="font-family:Verdana, Geneva, sans-serif; font-size:11px; height:20px;"  />
+                      </div>
+                      <div class="metal_calc_div3_1">
+                        <input name="param2" size="10"   style="font-family:Verdana, Geneva, sans-serif; font-size:11px; height:20px;" />
+                      </div>
+                      <div class="metal_calc_div3_1">
+                        <select name="units2"  style="font-family:Verdana, Geneva, sans-serif; font-size:11px;" >
+                          <option selected="">in</option>
+                          <option>ft</option>
+                          <option>yd</option>
+                          <option>mm</option>
+                          <option>cm</option>
+                          <option>mtr</option>
+                        </select>
+                      </div>
+                    </div>
+                    <div class="metal_calc_div3">
+                      <div class="metal_calc_div3_1">
+                        <input name="lbl3" onblur="ChangeLabel();" onfocus="if(navigator.appName == 'Netscape'&amp;&amp; parseInt(navigator.appVersion) == 3); else document.forms[0].param3.focus(); " size="10"  style="font-family:Verdana, Geneva, sans-serif; font-size:11px; height:20px;" >
+                      </div>
+                      <div class="metal_calc_div3_1">
+                        <input name="param3" size="10"  style="font-family:Verdana, Geneva, sans-serif; font-size:11px; height:20px;"  />
+                      </div>
+                      <div class="metal_calc_div3_1">
+                        <select name="units3"  style="font-family:Verdana, Geneva, sans-serif; font-size:11px;" >
+                          <option selected="">in</option>
+                          <option>ft</option>
+                          <option>yd</option>
+                          <option>mm</option>
+                          <option>cm</option>
+                          <option>mtr</option>
+                        </select>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="metal_calc_div2"> </div>
+                  <div style="margin-left:0px; text-align: center;" class="metal_calc_div4">
+                    <div class="metal_calc_div4_0">CALCULATED RESULT</div>
+                    <div style="margin-left:5px;" class="metal_calc_div4_1">
+                      <div class="metal_calc_div4_2" align="center" >
+                        <input maxlength="8" name="result" onblur="ChangeLabel();" onfocus="if(navigator.appName == 'Netscape'&amp;&amp; parseInt(navigator.appVersion) == 3); else document.forms[0].Submit.focus(); " size="18"  style="border:solid; border-width:thin; border-color:#09F;"/>
+                        <br />
+                        <br />
+                      </div>
+                      <div class="metal_calc_div4_2"  >
+                        <input type="submit" value="Calculate" name="Submit">
+                        <br />
+                        <br />
+                        <input name="reset" onclick="ChangeLabel();ClearFields();return false;" type="reset" value="Reset" />
+                      </div>
+                    </div>
+                    <div style="margin-left:30px;" class="metal_calc_div4_1"><img src="images/w_calc/round.jpg"  width="141" height="130" id="pictures" /></div>
+                  </div>
+                </div>
+              </form>
+              
+              <script type="text/javascript" language="javascript">
+    
+                                /* Author: Rik Tamm-Daniels email: rtd@bu.edu
+    
+    
+    
+                                */
+                                
+                                function showimage()
+                                                {
+                                                if (!document.images)
+                                                return
+                                                document.images.pictures.src=
+                                                document.form1.form.options[document.form1.form.selectedIndex].value
+                                                }
+    
+                                    var focusflag = false;
+    
+                                    var Factor = new Array(47);
+                                    Factor[0] = .3462;
+                                    Factor[1] = .3604;
+                                    Factor[2] = .3568;
+                                    Factor[3] = .3568;
+                                    Factor[4] = .3533;
+                                    Factor[5] = .3498;
+                                    Factor[6] = .3462;
+                                    Factor[7] = .3427;
+                                    Factor[8] = .3356;
+                                    Factor[9] = .3392;
+                                    Factor[10] = .3392;
+                                    Factor[11] = .3462;
+                                    Factor[12] = .3462;
+                                    Factor[13] = .3568;
+                                    Factor[14] = .3568;
+                                    Factor[15] = .3604;
+                                    Factor[16] = 1.030;
+                                    Factor[17] = 1.010;
+                                    Factor[18] = 1.132;
+                                    Factor[19] = 1.125;
+                                    Factor[20] = 1.121;
+                                    Factor[21] = 1.075;
+                                    Factor[22] = 1.072;
+                                    Factor[23] = 1.075;
+                                    Factor[24] = 1.012;
+                                    Factor[25] = 1.012;
+                                    Factor[26] = 1.037;
+                                    Factor[27] = 1.012;
+                                    Factor[28] = 1.030;
+                                    Factor[29] = 1.132;
+                                    Factor[30] = 1.012;
+                                    Factor[31] = .229;
+                                    Factor[32] = .236;
+                                    Factor[33] = .575;
+                                    Factor[34] = .812;
+                                    Factor[35] = .911;
+                                    Factor[36] = .911;
+                                    Factor[37] = 1.084;
+                                    Factor[38] = 1.095;
+                                    Factor[39] = 1.144;
+                                    Factor[40] = 1.303;
+    
+                                    Factor[41] = 1.339;
+    
+                                    Factor[42] = 1.448;
+    
+                                    Factor[43] = 2.120;
+    
+                                    Factor[44] = 2.462;
+    
+                                    Factor[45] = 2.466;
+    
+                                    var RoundOff = 5;
+    
+    
+    
+                            function UnitConvertI(value,type){
+    
+    
+    
+    
+    
+                                        if(type=="cm")
+    
+                                            value = value/2.54;
+    
+                                        if(type=="mtr")
+    
+                                            value = (value*100)/2.54;
+    
+                                        if(type== "mm")
+    
+                                            value = (value/10)/2.54;
+    
+                                        if(type=="ft")
+    
+                                            value = value*12;
+    
+                                        if(type=="yd")
+    
+                                            value = value*36;
+    
+    
+    
+    
+    
+    
+    
+                                return value;
+    
+                                }
+    
+                            function UnitConvertF(value,type){
+    
+    
+    
+    
+                                        if(type== "cm")
+    
+                                            value = (value/2.54)/12;
+    
+                                        if(type =="mtr")
+    
+                                            value = ((value*100)/2.54)/12;
+    
+                                        if(type=="mm")
+    
+                                            value = ((value/10)/2.54)/12;
+    
+                                        if(type=="in")
+    
+                                            value = value/12;
+    
+                                        if(type=="yd")
+    
+                                            value = value*3;
+    
+    
+    
+    
+    
+                                return value;
+    
+                                }
+    
+                            function CheckNum(value,label){
+    
+                                    var String1 = new String(value);
+    
+                                    var String2 = new String("");
+    
+                                    var String3 = new String("");
+    
+                                    var String4 = new String("");
+    
+                                    var temp;
+    
+                                    var i=0;
+    
+                                    var count=0;
+    
+                                    for(i=0;i<String1.length;i++){
+    
+                                        String2 = new String(parseFloat(String1.charAt(i)));
+    
+                                        if(String1.charAt(i)==".")
+    
+                                            count++;
+    
+    
+    
+                                        if((String2.length!=1&&String1.charAt(i)!='.')||count>1){
+    
+                                            alert("You entered an illegal value for the " + label);
+    
+                                            return false;
+    
+                                        }
+    
+                                    }
+    
+                                    return true;
+    
+                                }
+    
+                            function CheckParam(Param1,Param2,Param3,Param4){
+    
+                                    var Form = document.forms[0].form.options[document.forms[0].form.selectedIndex].text;
+                                    var valid1 = 0,valid2 = 0,valid3 = 0,valid4 = 0;
+                                    var counter = 0;
+    
+    
+                                        if(Form=="Round"||Form=="Square"||Form=="Hexagonal"||Form=="Octagonal"){
+    
+                                            if(Param1==""||Param3==""||Param4 == ""){
+    
+                                            alert("You must fill in values for the Diameter And the Length!");
+    
+                                            return false;
+    
+                                            }
+    
+                                            valid1 = CheckNum(Param1,"Diameter");
+    
+                                            valid3 = CheckNum(Param3,"Length");
+    
+                                            valid4 = CheckNum(Param4,"Number of Pieces");
+    
+                                            if(valid1!=true||valid3!=true||valid4!=true)
+    
+                                                return false;
+    
+                                        }
+    
+                                        if(Form=="Flat"||Form=="Sheet"||Form=="Plate"||Form=="Rectangle"){
+    
+                                        if(Param1==""||Param3==""||Param4 == ""||Param2==""){
+    
+                                            alert("You must fill in values for the Thickness And the Width And the Length!");
+    
+                                            return false;
+    
+                                            }
+    
+                                            valid1 = CheckNum(Param1,"Thickness");
+    
+                                            valid2 = CheckNum(Param2,"Width");
+    
+                                            valid3 = CheckNum(Param3,"Length");
+    
+                                            valid4 = CheckNum(Param4,"Number of Pieces");
+    
+                                            if(valid1!=true||valid3!=true||valid4!=true||valid2!=true)
+    
+                                                return false;
+    
+    
+    
+                                        }
+    
+                                        if(Form=="Tubular"){
+    
+                                        if(Param1==""||Param3==""||Param4 == ""||Param2==""){
+    
+                                            alert("You must fill in values for the Outer Diameter And the Wall And the Length!");
+    
+                                            return false;
+    
+                                            }
+    
+                                            valid1 = CheckNum(Param1,"Outer Diameter");
+    
+                                            valid2 = CheckNum(Param2,"Wall");
+    
+                                            valid3 = CheckNum(Param3,"Length");
+    
+                                            valid4 = CheckNum(Param4,"Number of Pieces");
+    
+                                            if(valid1!=true||valid2!=true||valid3!=true||valid4!=true)
+    
+                                                return false;
+    
+    
+    
+                                        }
+    
+                                        if(Form=="Circular"){
+    
+                                        if(Param1==""||Param3==""||Param4 == ""){
+    
+                                            alert("You must fill in values for the Diameter And the Thickness!");
+    
+                                            return false;
+    
+                                            }
+    
+                                            valid1 = CheckNum(Param1,"Diameter");
+    
+                                            valid3 = CheckNum(Param3,"Thickness");
+    
+                                            valid4 = CheckNum(Param4,"Number of Pieces");
+    
+                                            if(valid1!=true||valid3!=true||valid4!=true)
+    
+                                                return false;
+    
+    
+    
+                                        }
+    
+                                        if(Form=="Ring"){
+    
+                                        if(Param1==""||Param2==""||Param3==""||Param4 == ""){
+    
+                                            alert("You must fill in values for the Outer Diameter And the Inner Diameter And the Thickness!");
+    
+                                            return false;
+    
+                                            }
+    
+                                            valid1 = CheckNum(Param1,"Outer Diameter");
+    
+                                            valid2 = CheckNum(Param2,"Inner Diameter");
+    
+                                            valid3 = CheckNum(Param3,"Thickness");
+    
+                                            valid4 = CheckNum(Param4,"Number of Pieces");
+    
+                                            if(valid1!=true||valid2!=true||valid3!=true||valid4!=true)
+    
+                                                return false;
+    
+    
+    
+                                        }
+    
+    
+    
+    
+    
+    
+    
+                                    return true;
+    
+                                }
+    
+                            function CalculateWeight(){
+    
+    
+    
+                                    var Param = new Array(5);
+    
+                                    var Units = new Array(4);
+    
+                                    var Convert;
+    
+                                    var FormType;
+    
+                                    var Result;
+    
+                                    var Good;
+    
+                                    Param[0] = document.forms[0].param1.value;
+    
+                                    Param[1] = document.forms[0].param2.value;
+    
+                                    Param[2] = document.forms[0].param3.value;
+    
+                                    Param[3] = document.forms[0].param4.value;
+    
+                                    Good = CheckParam(Param[0],Param[1],Param[2],Param[3]);
+    
+                                    if(!Good)
+    
+                                        return;
+    
+    
+    
+    
+    
+                                    Units[0] = document.forms[0].units1.options[document.forms[0].units1.selectedIndex].text;
+    
+                                    Units[1] = document.forms[0].units2.options[document.forms[0].units2.selectedIndex].text;;
+    
+                                    Units[2] = document.forms[0].units3.options[document.forms[0].units3.selectedIndex].text;;
+    
+    
+    
+                                    Param[0] = UnitConvertI(Param[0],Units[0]);
+    
+                                    Param[1] = UnitConvertI(Param[1],Units[1]);
+    
+                                    Param[2] = UnitConvertF(Param[2],Units[2]);
+    
+    
+    
+                                    FormType = document.forms[0].form.options[document.forms[0].form.selectedIndex].text;
+    
+                                    if(document.forms[0].product.selectedIndex>0)
+    
+                                    Convert = Factor[document.forms[0].product.selectedIndex-1];
+    
+                                    else
+    
+                                    Convert = 1;
+    
+                                    document.forms[0].result.rsize = "4";
+    
+    
+    
+    
+                                        if(FormType=="Round"){
+    
+                                            Result = new String(2.6729/2.2046 * Param[0] * Param[0] * Convert * Param[2] * Param[3]);
+    
+                                            document.forms[0].result.value = Result.substring(0,Result.indexOf(".")+RoundOff);
+    
+                                        }
+    
+                                        if(FormType=="Square"){
+    
+                                            Result = new String(3.4032/2.2046 * Param[0] * Param[0] * Convert * Param[2] * Param[3]);
+    
+                                            document.forms[0].result.value = Result.substring(0,Result.indexOf(".")+RoundOff);
+    
+                                        }
+                                        
+                                        if(FormType=="Hexagonal"){
+    
+                                            Result= new String(2.9473/2.2046 * Param[0] * Param[0] * Convert * Param[2] * Param[3]);
+    
+                                            document.forms[0].result.value = Result.substring(0,Result.indexOf(".")+RoundOff);
+    
+                                        }
+    
+                                        if(FormType=="Octagonal"){
+    
+                                            Result = new String(2.8193/2.2046 * Param[0] * Param[0] * Convert * Param[2] * Param[3]);
+    
+                                            document.forms[0].result.value = Result.substring(0,Result.indexOf(".")+RoundOff);
+    
+                                        }
+    
+                                        if(FormType=="Flat"||FormType=="Sheet"||FormType=="Plate"||FormType=="Rectangle"){
+    
+                                            Result = new String(3.4032/2.2046 * Param[0] * Convert * Param[1] * Param[2] * Param[3]);					document.forms[0].result.value = Result.substring(0,Result.indexOf(".")+RoundOff);
+    
+                                        }
+    
+                                        if(FormType=="Tubular"){
+    
+                                            Result = 10.68/2.2046 * (Param[0] - Param[1]) * Convert * Param[1] * Param[2] * Param[3];
+    
+                                            if(Result<0)
+    
+                                                alert("The Width of the Tube Wall cannot exceed the Outer Diameter!");
+    
+                                            else{
+    
+                                            Result = new String(Result);
+    
+                                            document.forms[0].result.value = Result.substring(0,Result.indexOf(".")+RoundOff);
+    
+                                            }
+    
+                                        }
+    
+                                        if(FormType=="Circular"){
+    
+                                            Param[2] = UnitConvertI(Param[2],"ft");
+    
+                                            Result = new String(.22274/2.2046 * Param[0] * Convert * Param[0] * Param[2] * Param[3]);
+    
+                                            document.forms[0].result.value = Result.substring(0,Result.indexOf(".")+RoundOff);
+    
+                                        }
+    
+                                        if(FormType=="Ring"){
+    
+                                            Param[2] = UnitConvertI(Param[2],"ft");
+    
+                                            Result = (.22274/2.2046 * Param[2] * ((Param[0]*Param[0]) - (Param[1]*Param[1])) * Convert * Param[3]);
+    
+                                            if(Result<0)
+    
+                                                alert("The Inner Diameter cannot exceed the Outer Diameter!");
+    
+                                            else{
+    
+                                            Result = new String(Result);
+    
+                                            document.forms[0].result.value = Result.substring(0,Result.indexOf(".")+RoundOff);
+    
+                                            }
+    
+                                        }
+    
+    
+    
+    
+    
+    
+    
+                            }
+    
+                            function ClearFields(){
+    
+                                document.forms[0].param1.value = "";
+    
+                                document.forms[0].param2.value = "";
+    
+                                document.forms[0].param3.value = "";
+    
+                                document.forms[0].param4.value = "1";
+    
+                                document.forms[0].result.value = "";
+    
+    
+    
+                                }
+    
+                            function ChangeLabel(){
+    
+                                var formType;
+    
+                                formType = document.forms[0].form.options[document.forms[0].form.selectedIndex].text;
+    
+    
+    
+    
+    
+    
+    
+                                if(formType=="Round"){
+    
+                                    document.forms[0].lbl1.value = "Diameter:";
+    
+                                    document.forms[0].lbl2.value = "";
+    
+                                    document.forms[0].lbl3.value = "Length:";
+    
+                                    }
+    
+                                if(formType=="Square"){
+    
+                                    document.forms[0].lbl1.value = "Diameter:";
+    
+                                    document.forms[0].lbl2.value = "";
+    
+                                    document.forms[0].lbl3.value = "Length:";
+    
+                                    }
+                                    
+                                    
+                                    if(formType=="Rectangle"){
+    
+                                    document.forms[0].lbl1.value = "Thickness:";
+    
+                                    document.forms[0].lbl2.value = "Width:";
+    
+                                    document.forms[0].lbl3.value = "Length:";
+    
+                                    }
+                                    
+    
+                                if(formType== "Hexagonal"){
+    
+                                    document.forms[0].lbl1.value = "Diameter:";
+    
+                                    document.forms[0].lbl2.value = "";
+    
+                                    document.forms[0].lbl3.value = "Length:";
+    
+                                    }
+    
+                                if(formType=="Octagonal"){
+    
+                                    document.forms[0].lbl1.value = "Diameter:";
+    
+                                    document.forms[0].lbl2.value = "";
+    
+                                    document.forms[0].lbl3.value = "Length:";
+    
+                                    }
+    
+                                if(formType=="Flat"||formType=="Sheet"||formType=="Plate"){
+    
+                                    document.forms[0].lbl1.value = "Thickness:";
+    
+                                    document.forms[0].lbl2.value = "Width:";
+    
+                                    document.forms[0].lbl3.value = "Length:";
+    
+                                    }
+    
+                                if(formType=="Tubular"){
+    
+                                    document.forms[0].lbl1.value = "Outer Diameter:";
+    
+                                    document.forms[0].lbl2.value = "Wall:";
+    
+                                    document.forms[0].lbl3.value = "Length:";
+    
+                                    }
+    
+                                if(formType=="Circular"){
+    
+                                    document.forms[0].lbl1.value = "Diameter:";
+    
+                                    document.forms[0].lbl2.value = "";
+    
+                                    document.forms[0].lbl3.value = "Thickness:";
+    
+                                    }
+    
+                                if(formType=="Ring"){
+    
+                                    document.forms[0].lbl1.value = "Outer Diameter:";
+    
+                                    document.forms[0].lbl2.value = "Inner Diameter:";
+    
+                                    document.forms[0].lbl3.value = "Thickness:";
+    
+                                    }
+    
+    
+    
+    
+    
+                            }
+    
+                            ChangeLabel();
+    
+                            ClearFields();
+    
+                        </script> 
+             
+            </article>-->
+            
+       </section>
+      <section class="allBoxes2">
+        <div>
+          <h2>Our speciality</h2>
+        </div>
+        <article class="col-lg-2 col-md-3 col-sm-3" style="width:300px">
+          <ul class="list2">
+            <li><em></em>
+              <p class="extra-wrap"><a href="designer-sheet.html">Designer Sheets</a></p>
+            </li>
+            <li><em></em>
+              <p class="extra-wrap"><a href="spray-nozzle.html">Spray Nozzle</a></p>
+            </li>
+            <li><em></em>
+              <p class="extra-wrap"><a href="capillary-tubes.html">Stainless Steel Capillary Tubes</a></p>
+            </li>
+          </ul>
+        </article>
+        <article class="col-lg-2 col-md-3 col-sm-3" style="width:300px">
+          <ul class="list2">
+            <li><em></em>
+              <p class="extra-wrap"><a href="instrumentation-fittings.html">Instrumentation Fittings</a></p>
+            </li>
+            <li><em></em>
+              <p class="extra-wrap"><a href="forgings.html">Forgings</a></p>
+            </li>
+            <li><em></em>
+              <p class="extra-wrap"><a href="ball-check-gate-globe-plug-butterfly-valves.html">Valves</a></p>
+            </li>
+          </ul>
+        </article>
+        <article class="col-lg-2 col-md-3 col-sm-3" style="width:300px">
+          <ul class="list2">
+            <li><em></em>
+              <p class="extra-wrap"><a href="railing.html">Railing</a></p>
+            </li>
+            <li><em></em>
+              <p class="extra-wrap"><a href="hip-prosthesis.html">Orthopedic Titanium Implant</a></p>
+            </li>
+            <li><em></em>
+              <p class="extra-wrap"><a href="pharma-products.html">Pharma Products</a></p>
+            </li>
+          </ul>
+        </article>
+        <article class="col-lg-2 col-md-3 col-sm-3" style="width:300px">
+          <ul class="list2">
+            <li><em></em>
+              <p class="extra-wrap"><a href="stainless-steel-hoses.html">Stainless Steel Hoses</a></p>
+            </li>
+            <li><em></em>
+              <p class="extra-wrap"><a href="refactory-anchors.html">Refractory Anchor's & Rivets</a></p>
+            </li>
+            <li><em></em>
+              <p class="extra-wrap"><a href="cnc-machined.html">CNC Machined Parts</a></p>
+            </li>
+          </ul>
+        </article>
+      </section>
+    </div>
+  </div>
+</div>
+<!--footer-->
+<footer>
+  <div class="container">
+    <div class="row">
+      <article class="col-lg-4 col-md-4 col-sm-4"  style="width:100%;"> <a href="index.html"><img src="img/foo_logo.png" width="200" alt=""></a>
+       <a href="payment.php"><img src="images/paypal.jpg"  style="padding-right:0%; float:right;"></a>
+      
+        <p>&copy; <span id="copyright-year"></span> | <a href="#">Privacy Policy</a></p>
+       
+      </article>
+    </div>
+  </div>
+</footer>
+<script src="js/bootstrap.min.js"></script> 
+<script src="js/tm-scripts.js"></script> 
+<!-- FlexSlider --> 
+<!--<script defer src="js/jquery.flexslider.js"></script> 
+<script type="text/javascript">
+    $(function(){
+      SyntaxHighlighter.all();
+    });
+    $(window).load(function(){
+      $('.flexslider').flexslider({
+        animation: "slide",
+        start: function(slider){
+          $('body').removeClass('loading');
+        }
+      });
+    });
+  </script>-->
+<!--  <script src="bootstrap/js/jquery.min.js" type="text/javascript"></script> 
+<script src="bootstrap/js/bootstrap.min.js" type="text/javascript"></script>
+<script src="bootstrap/js/default.js" type="text/javascript"></script>-->
+
+
+<script src="bootstrap/js/camera.min.js" type="text/javascript"></script>
+<script src="bootstrap/js/jquery.easing.1.3.js" type="text/javascript"></script>
+<script type="text/javascript">
+	function startCamera() {
+			$('#camera_wrap').camera({ fx: 'simpleFade', time: 2000, loader: 'none', playPause: false, height: '63%', pagination: true });
+			$('#camera_wrap_2').camera({ fx: 'simpleFade', time: 2000, loader: 'none', playPause: false, height: '63%', pagination: true });
+		}
+	$(function(){startCamera()});
+</script>
+</body>
+</html>
